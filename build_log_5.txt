@@ -1,0 +1,30 @@
+
+> golden-planetarium@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local, .env
+
+ΓÜá The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 6.4s
+  Running TypeScript ...
+Failed to compile.
+
+./src/auth.ts:21:5
+Type error: Type 'import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/prisma-adapter/node_modules/@auth/core/adapters").Adapter' is not assignable to type 'import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/core/adapters").Adapter'.
+  Types of property 'createUser' are incompatible.
+    Type '((user: import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/prisma-adapter/node_modules/@auth/core/adapters").AdapterUser) => import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/prisma-adapter/node_modules/@auth/core/types").Awaitable<.....' is not assignable to type '((user: import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/core/adapters").AdapterUser) => import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/core/types").Awaitable<import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetari...'.
+      Type '(user: import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/prisma-adapter/node_modules/@auth/core/adapters").AdapterUser) => import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/prisma-adapter/node_modules/@auth/core/types").Awaitable<...>' is not assignable to type '(user: import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/core/adapters").AdapterUser) => import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/core/types").Awaitable<import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetariu...'.
+        Type 'import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/prisma-adapter/node_modules/@auth/core/types").Awaitable<import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/prisma-adapter/node_modules/@auth/core/adapters").AdapterUser>' is not assignable to type 'import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/core/types").Awaitable<import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/core/adapters").AdapterUser>'.
+          Type 'AdapterUser' is not assignable to type 'Awaitable<AdapterUser>'.
+            Property 'role' is missing in type 'import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/prisma-adapter/node_modules/@auth/core/adapters").AdapterUser' but required in type 'import("C:/Users/umesh/.gemini/antigravity/playground/golden-planetarium/node_modules/@auth/core/adapters").AdapterUser'.
+
+  19 | export const { handlers, auth, signIn, signOut } = NextAuth({
+  20 |     ...authConfig,
+> 21 |     adapter: PrismaAdapter(prisma),
+     |     ^
+  22 |     session: { strategy: "jwt" },
+  23 |     providers: [
+  24 |         Credentials({
+Next.js build worker exited with code: 1 and signal: null

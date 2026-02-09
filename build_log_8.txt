@@ -1,0 +1,50 @@
+
+> golden-planetarium@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local, .env
+
+ΓÜá The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 7.0s
+  Running TypeScript ...
+  Collecting page data using 15 workers ...
+Error: Failed to collect configuration for /dashboard
+    at ignore-listed frames {
+  [cause]: Error [PrismaClientInitializationError]: `PrismaClient` needs to be constructed with a non-empty, valid `PrismaClientOptions`:
+  
+  ```
+  new PrismaClient({
+    ...
+  })
+  ```
+  
+  or
+  
+  ```
+  constructor() {
+    super({ ... });
+  }
+  ```
+            
+      at module evaluation (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\ssr\_82b0830f._.js:415:61687)
+      at instantiateModule (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\ssr\[turbopack]_runtime.js:740:9)
+      at getOrInstantiateModuleFromParent (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\ssr\[turbopack]_runtime.js:763:12)
+      at Context.esmImport [as i] (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\ssr\[turbopack]_runtime.js:228:20)
+      at module evaluation (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\ssr\[root-of-the-server]__0ffee8e7._.js:1:6148)
+      at instantiateModule (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\ssr\[turbopack]_runtime.js:740:9)
+      at getOrInstantiateModuleFromParent (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\ssr\[turbopack]_runtime.js:763:12)
+      at Context.esmImport [as i] (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\ssr\[turbopack]_runtime.js:228:20)
+      at module evaluation (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\ssr\[root-of-the-server]__bf7baa02._.js:1:319) {
+    clientVersion: '7.3.0',
+    errorCode: undefined,
+    retryable: undefined
+  }
+}
+
+> Build error occurred
+Error: Failed to collect page data for /dashboard
+    at ignore-listed frames {
+  type: 'Error'
+}

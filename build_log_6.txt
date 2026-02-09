@@ -1,0 +1,47 @@
+
+> golden-planetarium@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local, .env
+
+ΓÜá The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 6.8s
+  Running TypeScript ...
+  Collecting page data using 15 workers ...
+Error [PrismaClientInitializationError]: `PrismaClient` needs to be constructed with a non-empty, valid `PrismaClientOptions`:
+
+```
+new PrismaClient({
+  ...
+})
+```
+
+or
+
+```
+constructor() {
+  super({ ... });
+}
+```
+          
+    at module evaluation (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\_e87708e8._.js:404:61174)
+    at instantiateModule (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[turbopack]_runtime.js:740:9)
+    at getOrInstantiateModuleFromParent (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[turbopack]_runtime.js:763:12)
+    at Context.esmImport [as i] (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[turbopack]_runtime.js:228:20)
+    at module evaluation (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[root-of-the-server]__3d3b5354._.js:1:1601)
+    at instantiateModule (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[turbopack]_runtime.js:740:9)
+    at instantiateRuntimeModule (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[turbopack]_runtime.js:768:12)
+    at getOrInstantiateRuntimeModule (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[turbopack]_runtime.js:781:12)
+    at Object.m (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[turbopack]_runtime.js:790:18) {
+  clientVersion: '7.3.0',
+  errorCode: undefined,
+  retryable: undefined
+}
+
+> Build error occurred
+Error: Failed to collect page data for /api/attendance
+    at ignore-listed frames {
+  type: 'Error'
+}

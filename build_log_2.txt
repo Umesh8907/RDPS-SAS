@@ -1,0 +1,24 @@
+
+> golden-planetarium@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local, .env
+
+ΓÜá The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 6.4s
+  Running TypeScript ...
+Failed to compile.
+
+./src/app/dashboard/advances/page.tsx:49:41
+Type error: 'session' is possibly 'null'.
+
+  47 |
+  48 |     const relevantLabourers = await prisma.labour.findMany({
+> 49 |         where: role === "SUPERVISOR" && session.user.id ? {
+     |                                         ^
+  50 |             site: { supervisorId: session.user.id }
+  51 |         } : {},
+  52 |         select: { id: true, name: true, siteId: true },
+Next.js build worker exited with code: 1 and signal: null

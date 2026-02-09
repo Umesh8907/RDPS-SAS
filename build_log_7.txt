@@ -1,0 +1,24 @@
+
+> golden-planetarium@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local, .env
+
+ΓÜá The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 6.4s
+  Running TypeScript ...
+Failed to compile.
+
+./src/lib/prisma.ts:6:5
+Type error: Object literal may only specify known properties, and 'datasources' does not exist in type 'Subset<PrismaClientOptions, PrismaClientOptions>'.
+
+  4 |
+  5 | export const prisma = globalForPrisma.prisma || new PrismaClient({
+> 6 |     datasources: {
+    |     ^
+  7 |         db: {
+  8 |             url: process.env.DATABASE_URL,
+  9 |         },
+Next.js build worker exited with code: 1 and signal: null

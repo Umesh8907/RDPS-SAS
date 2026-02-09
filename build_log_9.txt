@@ -1,0 +1,27 @@
+
+> golden-planetarium@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local, .env
+
+ΓÜá The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 6.7s
+  Running TypeScript ...
+  Collecting page data using 15 workers ...
+Error [PrismaClientConstructorValidationError]: Using engine type "client" requires either "adapter" or "accelerateUrl" to be provided to PrismaClient constructor.
+Read more at https://pris.ly/d/client-constructor
+    at module evaluation (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\_e87708e8._.js:404:61174)
+    at instantiateModule (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[turbopack]_runtime.js:740:9)
+    at getOrInstantiateModuleFromParent (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[turbopack]_runtime.js:763:12)
+    at Context.esmImport [as i] (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[turbopack]_runtime.js:228:20)
+    at module evaluation (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[root-of-the-server]__a3462d7f._.js:1:1601)
+    at instantiateModule (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[turbopack]_runtime.js:740:9)
+    at instantiateRuntimeModule (C:\Users\umesh\.gemini\antigravity\playground\golden-planetarium\.next\server\chunks\[turbopack]_runtime.js:768:12)
+
+> Build error occurred
+Error: Failed to collect page data for /api/sites/[id]
+    at ignore-listed frames {
+  type: 'Error'
+}
