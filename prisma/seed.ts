@@ -1,14 +1,6 @@
-import { PrismaClient } from "@prisma/client"
-import { Pool } from "pg"
-import { PrismaPg } from "@prisma/adapter-pg"
-import bcrypt from "bcryptjs"
 import "dotenv/config"
-
-const connectionString = process.env.DATABASE_URL!
-
-const pool = new Pool({ connectionString })
-const adapter = new PrismaPg(pool)
-const prisma = new PrismaClient({ adapter })
+import { prisma } from "../src/lib/prisma"
+import bcrypt from "bcryptjs"
 
 async function main() {
     // Create first admin user
@@ -31,10 +23,9 @@ async function main() {
 
 main()
     .then(async () => {
-        await prisma.$disconnect()
+        // await prisma.$disconnect() - handled by app lifecycle mostly, but for script it's fine to just exit
     })
     .catch(async (e) => {
         console.error(e)
-        await prisma.$disconnect()
         process.exit(1)
     })
